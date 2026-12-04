@@ -17,8 +17,14 @@ This repository contains Python projects I've built while learning programming f
 
 ## Projects
 
-More projects will be added as I continue learning.
-
+###1. Employee payroll and Tax classification system 
+A python program that: 
+- collect employee information:
+- classifies employee based on performance scores
+- calculate performance bonuses
+- calculate tax and final take-home salary.
+**main python file** ' payroll system.py'
+  
 ## Learning Goals
 
 - Improve my Python programming skills.
